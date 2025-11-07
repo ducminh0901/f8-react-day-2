@@ -10,5 +10,5 @@ export default defineConfig({
             },
         }),
     ],
-    base: "/my-react-app/",
+    base: "/f8-react-day-2/",
 });
